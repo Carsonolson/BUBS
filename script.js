@@ -1,21 +1,27 @@
-// OPEN MODAL
-const modal = document.getElementById("quoteModal");
-const quoteBtn = document.querySelector(".cta-btn");
-const closeBtn = document.querySelector(".close");
+document.addEventListener("DOMContentLoaded", () => {
 
-quoteBtn.addEventListener("click", (e) => {
-    e.preventDefault(); // prevents jumping to #contact
-    modal.style.display = "flex";
-});
+    const modal = document.getElementById("quoteModal");
+    const quoteBtns = document.querySelectorAll(".cta-btn, .cta-nav");
+    const closeBtn = document.querySelector(".close");
 
-// CLOSE MODAL
-closeBtn.addEventListener("click", () => {
-    modal.style.display = "none";
-});
+    // OPEN MODAL
+    quoteBtns.forEach(btn => {
+        btn.addEventListener("click", (e) => {
+            e.preventDefault();
+            modal.style.display = "flex";
+        });
+    });
 
-// CLOSE WHEN CLICKING OUTSIDE BOX
-window.addEventListener("click", (e) => {
-    if (e.target === modal) {
+    // CLOSE MODAL
+    closeBtn.addEventListener("click", () => {
         modal.style.display = "none";
-    }
+    });
+
+    // CLOSE WHEN CLICKING OUTSIDE BOX
+    window.addEventListener("click", (e) => {
+        if (e.target === modal) {
+            modal.style.display = "none";
+        }
+    });
+
 });

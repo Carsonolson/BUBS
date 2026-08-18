@@ -115,12 +115,9 @@ h1, h2, h3 {
 .modal {
     display: none;
     position: fixed;
-    z-index: 999;
-    inset: 0; /* shorthand for top/left/right/bottom: 0 */
+    inset: 0;
     background: rgba(0,0,0,0.6);
-
-    /* Center the modal box */
-    display: flex;
+    z-index: 999;
     justify-content: center;
     align-items: center;
 }
@@ -170,3 +167,67 @@ h1, h2, h3 {
     from { transform: scale(0.9); opacity: 0; }
     to { transform: scale(1); opacity: 1; }
 }
+.footer {
+    background: #111;
+    color: #ccc;
+    padding: 40px;
+}
+
+/* TOP ROW — SAME LEVEL AS OLD TERRACE/THORNHILL TEXT */
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* ensures everything sits on the same level */
+    margin-bottom: 20px;
+}
+
+/* EMPTY LEFT SIDE */
+.footer-left {
+    flex: 1;
+}
+
+/* RIGHT SIDE CONTENT */
+.footer-right {
+    text-align: right;
+}
+
+/* FOLLOW US + ICON */
+.footer-social {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.insta-icon {
+    height: 28px;
+    width: 28px;
+    vertical-align: middle;
+}
+
+/* INSTAGRAM BUTTON */
+.instagram-footer-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: #F2C94C;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+.instagram-footer-btn:hover {
+    background: #e0b63f;
+}
+
+/* BOTTOM ROW */
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #888;
+}
+
+
