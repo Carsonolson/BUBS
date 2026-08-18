@@ -75,10 +75,47 @@ h1, h2, h3 {
     box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
 
-/* ABOUT */
-.about {
+.about-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.about-underline {
+    width: 60px;
+    height: 4px;
+    background: #F2C94C;
+    border-radius: 2px;
+    margin-bottom: 25px;
+}
+
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
     padding: 60px 40px;
-    background: #fff;
+}
+
+.about-left {
+    flex: 1;
+    line-height: 1.6;
+    font-size: 18px;
+    color: #444;
+}
+
+.about-right {
+    flex: 0.7;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.about-photo {
+    width: 100%;
+    max-width: 280px; /* smaller image */
+    border-radius: 10px;
+    object-fit: cover;
 }
 
 /* GALLERY */
@@ -228,6 +265,35 @@ h1, h2, h3 {
     margin-top: 20px;
     font-size: 14px;
     color: #888;
+}
+.about-section {
+    display: flex;
+    justify-content: flex-start; /* keeps content aligned left */
+    align-items: center;
+    gap: 40px; /* space between text and image */
+    padding: 60px 40px;
+}
+
+.about-right {
+    flex: 0.8; /* reduces right column width so image moves left */
+    display: flex;
+    justify-content: flex-start; /* pushes image left */
+}
+
+
+@media (max-width: 800px) {
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-right {
+        justify-content: center;
+    }
+
+    .about-photo {
+        max-width: 90%;
+    }
 }
 
 
